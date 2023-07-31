@@ -1,3 +1,4 @@
+```
 package main
 
 import (
@@ -7,8 +8,6 @@ import (
 	"time"
 )
 
-
-```
 func main() {
 
 	c := make(chan string)
